@@ -20,7 +20,7 @@ This project is an interactive Microsoft Excel dashboard designed to compare bud
 
 ## Dashboard Preview
 
-*Add a screenshot of the dashboard here.*
+![Budget vs Actual Dashboard](Dashboard.png)
 
 ## Files Included
 - `Budget_vs_Actual_Dashboard.xlsx` – Excel workbook
