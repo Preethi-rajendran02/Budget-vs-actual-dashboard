@@ -38,4 +38,4 @@ This project is an interactive Microsoft Excel dashboard designed to compare bud
 ## Author
 **Preethi Rajendran**
 
-US CMA (Part 1 & Part 2 Passed) | Aspiring Financial Analyst
+US CMA (Part 1 & 2 cleared) | Aspiring Financial Analyst
